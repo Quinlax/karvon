@@ -1856,7 +1856,7 @@
   }
 
   // ---------- the installed app: offline copy, updates, the back button, backups ----------
-  const APP_VERSION = '12e7cf1638';
+  const APP_VERSION = '1ad7ae3100';
   const standalone = () => matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches || navigator.standalone === true;
   const hosted = /github\.io$/.test(location.hostname) || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
   function toast(t, ms) { const el = $('#toast'); el.textContent = t; el.hidden = false; clearTimeout(toast.tm); toast.tm = setTimeout(() => { el.hidden = true; }, ms || 2600); }
