@@ -6,7 +6,7 @@
     if (!sw || !st) return ''; if (st.kept >= st.of) return '<span class="tiny">The whole game is on this phone</span>';
     if (saving) return `<span class="tiny">Saving the game: ${Math.floor(st.done / st.all * 100)}%</span>`; return `<button class="link" data-a="app:save">${bad ? 'No network. Try again' : `Keep all chapters offline, ${Math.max(1, Math.round((st.all - st.done) / 1048576))} MB`}</button>`;
   }, draw = () => { const e = document.getElementById('appl'); if (e) e.innerHTML = inner(); };
-  const inner = () => `${inst && !alone() ? '<button class="btn lap" data-a="app:install" style="margin-bottom:4px">Install on this phone</button>' : ''}${word()}`;
+  const inner = () => `${inst && !alone() ? '<button class="btn lap" data-a="app:install" style="margin-bottom:4px">Install the game</button>' : ''}${word()}`;
   window.APP = {
     links() { if (stale) { stale = false; setTimeout(() => location.reload(), 60); } return `<div id="appl" style="text-align:center;margin-top:9px">${inner()}</div>`; },
     act(k) { if (k === 'save') { saving = true; bad = false; heard = Date.now(); draw(); tell({ keep: 'all' }); } else if (k === 'install' && inst) { const e = inst; inst = null; e.prompt(); e.userChoice.finally(draw); } },
