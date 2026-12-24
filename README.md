@@ -1,24 +1,23 @@
 # Karvon
 
-Two thousand years of the Silk Road: a trading game of caravans and ships, from the Han road in 130 BC to the Transcaspian Railway in 1888.
+One family, two thousand years of trade: a strategy game of caravans, fleets and rival houses on painted maps, from the Han road in 130 BC to the railway of the 1880s.
 
 Play it: https://quinlax.github.io/karvon/
 
-On a phone, open that address in Chrome or Samsung Internet and choose **Install app** (or **Add to Home screen**). After the first visit it opens with no network, and it keeps every painting on the phone.
+On a phone, open that address in Chrome or Samsung Internet and choose **Install app** (or **Add to Home screen**). A chapter works with no network once it has been opened. "Keep all chapters offline" on the first screen saves the whole game on the phone.
 
 ## What is in the game
 
-- 14 eras on one map: the Han road, the Sogdians, Baghdad, the monsoon road to China, the Mongol peace, Timur's Samarkand, Zheng He's treasure fleets, the last caravans, the Portuguese, Shah Abbas's silk (caravans and ships together), the Dutch Company, the Great Game, steam and the Suez Canal, and the iron road.
-- Each era has its own rule, a crisis that changes the map halfway through, and a goal. Finishing a goal leaves an heirloom that your family carries into every later era.
-- Bazaars that react to every load you trade, rivals who remember you, agents and captains who trade on their own, buildings that earn while you travel, monsoon winds, Portuguese patrols, Company shares, the telegraph, coal and rail freight.
-- Paintings in the style of the Timurid miniatures of Herat for every city.
-
-## Moving your progress
-
-Settings and backup, on the first screen, gives you a save code. Paste it into Karvon on another phone, or into the installed app, to carry on where you were.
+- Twelve chapters, each with its own map, goods and rivals: the Han road, Rome, the Sogdians, the monsoon seas, Mali, the Hanseatic League, Timur's Samarkand, the Americas in 1480, the silver galleons, the Dutch Company, the clippers and the railway.
+- Prices that move with what you and your rivals trade, news that travels, loans, captains who trade for you, and a market for bets on prices.
+- Seas with moving storms and winds, unknown islands, great convoys and one great journey in every chapter.
+- Robbers and pirates: you see the danger before you leave, hire guards, and decide to fight, pay or run with the odds in front of you.
+- Each chapter ends with an heir who brings a new skill into the family.
 
 ## What is here
 
-- `index.html`, `core.js` (the rules of the game), `ui.js` (the map and the screens), `manifest.webmanifest`, `sw.js` (the offline copy), icons, `fonts/` and `art/`.
+- `index.html`, `world.js` (the chapters), `geo.js` (the maps), `sim.js` (the rules), `game.js` (the screens), `app.js` and `sw.js` (installing and playing offline), `manifest.webmanifest`, icons, `fonts/`, `art/` and `pk/` (the city paintings of each chapter).
 
-The typefaces are Alegreya, Alegreya Sans and Reem Kufi, all under the SIL Open Font License.
+The earlier version of Karvon is in the history of this repository, up to commit c8b8562.
+
+The typefaces are Alegreya Sans and El Messiri, both under the SIL Open Font License.
